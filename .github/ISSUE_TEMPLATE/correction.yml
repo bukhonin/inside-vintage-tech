@@ -1,0 +1,20 @@
+name: "Correction"
+description: "Report an error in a film or on the site"
+labels: ["correction"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: "Film or page (link)"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What is wrong and what is correct"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Source that supports the correction (link, book, record)"

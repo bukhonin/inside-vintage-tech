@@ -1,0 +1,20 @@
+name: "Story or topic"
+description: "Share a memory or suggest a topic"
+labels: ["story"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: "Topic, place or object"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "Your story or suggestion"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "May we credit you? How should we sign it?"

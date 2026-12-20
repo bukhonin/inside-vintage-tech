@@ -1,0 +1,20 @@
+name: "Question"
+description: "Ask the author a question"
+labels: ["question"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: "Film or page"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "Your question"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "What you have found so far (optional)"
